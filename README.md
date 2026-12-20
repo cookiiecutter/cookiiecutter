@@ -9,7 +9,9 @@ I'm a data person based in Melbourne. I just finished a Master of Data Science a
 
 ### Tools I use
 **Data:** Python (pandas, scikit-learn), SQL, PySpark, R, MongoDB
+
 **Analytics:** Tableau, Excel, matplotlib
+
 **Engineering:** Git, TypeScript, React, Node.js, SQLite
 
 ### Reach me
